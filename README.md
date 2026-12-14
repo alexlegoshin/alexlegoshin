@@ -30,6 +30,16 @@ intelligence, computation, and consciousness.
 
 ---
 
+## Open-source contributions
+
+- **DEVSIM** — Reported a control-volume overestimation bug on 3D tetrahedral meshes,
+  provided a minimal reproducer, and validated a signed-area correction on ISE TCAD
+  and Gmsh meshes. The upstream fix shipped in DEVSIM 2.13.0.
+  [Issue #171](https://github.com/devsim/devsim/issues/171) ·
+  [v2.13.0 changelog](https://github.com/devsim/devsim/blob/main/CHANGES.md#version-2130)
+
+---
+
 ## Technologies & Tools
 
 ### Physics & Research
