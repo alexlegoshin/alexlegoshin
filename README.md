@@ -16,7 +16,8 @@ and design engineering workflows for R&D teams.
 
 ## Upstream contribution
 
-**DEVSIM.** Reported a control-volume overestimation bug on 3D tetrahedral meshes,
+**[DEVSIM](https://devsim.org/)** — a TCAD simulator for semiconductor devices.
+Reported a control-volume overestimation bug on 3D tetrahedral meshes,
 provided a minimal reproducer, and validated the signed-area correction on ISE TCAD
 and Gmsh meshes. The fix shipped in DEVSIM 2.13.0.
 [Issue #171](https://github.com/devsim/devsim/issues/171) ·
